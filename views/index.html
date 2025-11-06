@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fragments Trading Corp</title>
+  <link rel="stylesheet" href="/public/style.css">
+</head>
+<body>
+  <div id="global-loader" role="status" aria-live="polite">
+    <div class="spinner"></div>
+    <p>Loading...</p>
+  </div>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Fragments</h2>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#">Dashboard</a></li>
+          <li class="collapsible">
+            <a href="#" class="collapsible-toggle">Sales</a>
+            <ul class="collapsible-content">
+              <li><a href="#">Inquiries</a></li>
+              <li><a href="#">Quotations</a></li>
+            </ul>
+          </li>
+          <li class="collapsible">
+            <a href="#" class="collapsible-toggle">Purchasing</a>
+            <ul class="collapsible-content">
+              <li><a href="#">Purchase Orders</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Customers</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Users</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <h1>Dashboard</h1>
+        </div>
+        <div class="top-bar-right">
+          <div class="theme-switcher">
+            <button id="theme-toggle">
+              <svg id="theme-icon-light" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <svg id="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+          </div>
+          <div class="user-menu">
+            <!-- User menu will go here -->
+          </div>
+        </div>
+      </header>
+      <div class="content">
+        <div class="dashboard-grid">
+          <div class="kpi-grid">
+            <div class="card kpi-card">
+              <h4>New Inquiries (7d)</h4>
+              <p>12</p>
+            </div>
+            <div class="card kpi-card">
+              <h4>Quotations for Approval</h4>
+              <p>4</p>
+            </div>
+            <div class="card kpi-card">
+              <h4>POs for Approval</h4>
+              <p>2</p>
+            </div>
+            <div class="card kpi-card">
+              <h4>Orders In-Process</h4>
+              <p>8</p>
+            </div>
+          </div>
+          <div class="card chart-card">
+            <h4>Spending/Revenue by Category</h4>
+            <!-- Chart will be rendered here -->
+          </div>
+          <div class="card activity-card">
+            <h4>Recent Activity</h4>
+            <!-- Activity list will be rendered here -->
+          </div>
+          <div class="card tasks-card">
+            <h4>My Tasks</h4>
+            <div class="skeleton-wrapper">
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+            </div>
+            <!-- Task list will be rendered here -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="/public/app.js"></script>
+</body>
+</html>
